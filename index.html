@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Faith Haven Agriculture - AI Climate Dashboard</title>
+    <style>
+        body { font-family: 'Segoe UI', system-ui, sans-serif; margin:0; padding:0; background:#f7fafc; color:#2d3748; }
+        header { background:#2f855a; color:white; padding:30px; text-align:center; }
+        .wrapper { max-width:1000px; margin:30px auto; padding:0 20px; }
+        .grid { display:grid; grid-template-columns: 2fr 1fr; gap:25px; }
+        .card { background:white; padding:25px; border-radius:8px; box-shadow:0 4px 6px rgba(0,0,0,0.05); margin-bottom:25px; }
+        h2 { color:#2c5282; margin-top:0; border-bottom:2px solid #e2e8f0; padding-bottom:10px; }
+        table { width:100%; border-collapse:collapse; margin-top:15px; text-align:left; }
+        th { background:#edf2f7; padding:12px; font-weight:bold; }
+        .alert-box { background:#ebf8ff; border-left:5px solid #3182ce; padding:15px; border-radius:4px; margin-bottom:12px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Faith Haven Agriculture</h1>
+        <p>Live Regional AI Diagnostic Engine & Climate Adaptation Portal</p>
+    </header>
+
+    <div class="wrapper">
+        <div class="grid">
+            
+            <!-- LEFT PANEL: DATA INSIGHTS FROM OUR EXCEL PIPELINE -->
+            <div class="card">
+                <h2>Kericho County Regional Climate Risk Matrix</h2>
+                <p>This data table is dynamically calculated by our background analytics pipeline tracking sample farmer surveys across all 30 wards:</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Sub-County Region</th>
+                            <th>Average Soil Acidity</th>
+                            <th>Calculated Crop Vulnerability Index</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+    <tr>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0; font-weight:bold;">Ainamoi</td>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0; color:#c53030;">5.59 pH</td>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0;"><span style="background:#fff5f5; color:#9b2c2c; padding:4px 8px; border-radius:4px; font-weight:bold;">52.2% Risk</span></td>
+    </tr>
+    
+    <tr>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0; font-weight:bold;">Belgut</td>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0; color:#c53030;">5.58 pH</td>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0;"><span style="background:#fff5f5; color:#9b2c2c; padding:4px 8px; border-radius:4px; font-weight:bold;">52.4% Risk</span></td>
+    </tr>
+    
+    <tr>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0; font-weight:bold;">Bureti</td>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0; color:#c53030;">5.59 pH</td>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0;"><span style="background:#fff5f5; color:#9b2c2c; padding:4px 8px; border-radius:4px; font-weight:bold;">55.7% Risk</span></td>
+    </tr>
+    
+    <tr>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0; font-weight:bold;">Kipkelion East</td>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0; color:#c53030;">5.48 pH</td>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0;"><span style="background:#fff5f5; color:#9b2c2c; padding:4px 8px; border-radius:4px; font-weight:bold;">46.5% Risk</span></td>
+    </tr>
+    
+    <tr>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0; font-weight:bold;">Kipkelion West</td>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0; color:#c53030;">5.52 pH</td>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0;"><span style="background:#fff5f5; color:#9b2c2c; padding:4px 8px; border-radius:4px; font-weight:bold;">55.5% Risk</span></td>
+    </tr>
+    
+    <tr>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0; font-weight:bold;">Sigowet_Soin</td>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0; color:#c53030;">5.63 pH</td>
+        <td style="padding:12px; border-bottom:1px solid #e2e8f0;"><span style="background:#fff5f5; color:#9b2c2c; padding:4px 8px; border-radius:4px; font-weight:bold;">52.5% Risk</span></td>
+    </tr>
+    
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- RIGHT PANEL: DYNAMIC INTERACTIVE ADVISORY RULES -->
+            <div>
+                <div class="card" style="border-top:5px solid #dd6b20;">
+                    <h2>Agronomy Guardrails</h2>
+                    <div class="alert-box">
+                        <strong>Hybrid 6213 Advisory:</strong> Due to heavy winds, fields utilizing tall H6213 stalks must transition to deep tractor/oxen tillage to stabilize crop root beds.
+                    </div>
+                    <div class="alert-box">
+                        <strong>Shifting Rains Notice:</strong> Traditional March planting patterns are failing. Move crop cycles closer to mid-February to mitigate sudden dry spells.
+                    </div>
+                    <div class="alert-box">
+                        <strong>Intercropping Rule:</strong> Immediately halt single-hole maize and bean planting. Shift to structured row arrangements.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer style="text-align:center; padding:30px; color:#a0aec0;">
+        &copy; 2026 Faith Haven Agriculture Dashboard System. Automated with Python & Pandas.
+    </footer>
+
+</body>
+</html>
